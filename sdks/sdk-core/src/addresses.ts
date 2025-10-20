@@ -427,6 +427,16 @@ const EDEN_TESTNET_ADDRESSES: ChainAddresses = {
   swapRouter02Address: '0xCFDff26658fD838363dc9b0435443F175a83F6ce',
 }
 
+const SEI_ADDRESSES: ChainAddresses = {
+  v3CoreFactoryAddress: '0x142a6d3A5c088Df8C6B13afA39de18a0933D431D',
+  multicallAddress: '0xC7a26e28142AbA6B9Ee0a5FbCf7f8ba50ad19175',
+  quoterAddress: '0x5D924dC43c9CC3429Dbf4BAAD32a5B7EdE2d6177',
+  v3MigratorAddress: '0xC44D5d6FB3fF81E8a5B9C5cB7dbe358c775C2454',
+  nonfungiblePositionManagerAddress: '0xaFaf0291a15aaF7453E2F5954b6Ef56bC61CD21E',
+  tickLensAddress: '0x1Db278727d701FbD387F26Ca95f09ce9640e250d',
+  swapRouter02Address: '0xc8982aECE074781265a5A60b2f6Ad9EC1996b541',
+}
+
 const SOMNIA_ADDRESSES: ChainAddresses = {
   v3CoreFactoryAddress: '0xBC6646eA92e9142bC2a8fc2659032A92656686ac',
   multicallAddress: '0xD448241E2e32504264b984e2A946A008bb9E9104',
@@ -469,6 +479,7 @@ export const CHAIN_TO_ADDRESSES_MAP: Record<SupportedChainsType, ChainAddresses>
   [ChainId.SONEIUM]: SONEIUM_ADDRESSES,
   [ChainId.EDEN_TESTNET]: EDEN_TESTNET_ADDRESSES,
   [ChainId.SOMNIA]: SOMNIA_ADDRESSES,
+  [ChainId.SEI]: SEI_ADDRESSES,
 }
 
 /* V3 Contract Addresses */
