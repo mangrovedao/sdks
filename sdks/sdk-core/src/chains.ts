@@ -31,10 +31,12 @@ export enum ChainId {
   SONEIUM = 1868,
   EDEN_TESTNET = 3735928814,
   SOMNIA = 5031,
+  SEI = 1329,
 }
 
 export const SUPPORTED_CHAINS = [
   ChainId.MAINNET,
+  ChainId.SEI,
   ChainId.OPTIMISM,
   ChainId.OPTIMISM_GOERLI,
   ChainId.OPTIMISM_SEPOLIA,
